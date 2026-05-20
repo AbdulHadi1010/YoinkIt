@@ -1,4 +1,4 @@
-// Relay Chrome Extension - Context Extractor
+// YoinkIt Chrome Extension - Context Extractor
 // Shared module for rule-based conversation context extraction
 
 /**

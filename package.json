@@ -2,7 +2,7 @@
   "name": "relay-chrome-extension",
   "version": "1.0.0",
   "private": true,
-  "description": "Relay Chrome Extension - Never hit an AI dead end again",
+  "description": "YoinkIt Chrome Extension - Never hit an AI dead end again",
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest"

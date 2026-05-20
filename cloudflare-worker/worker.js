@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker — Groq API Proxy for Relay Smart Summary (V2)
+ * Cloudflare Worker — Groq API Proxy for YoinkIt Smart Summary (V2)
  *
  * POST /summarize
  * Body: { text: string, tier: "free" | "pro" }

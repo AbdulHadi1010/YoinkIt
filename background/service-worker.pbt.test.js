@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import fc from 'fast-check';
 
 /**
- * Property-based tests for the Relay Chrome Extension Service Worker.
+ * Property-based tests for the YoinkIt Chrome Extension Service Worker.
  * Tests usage tracking state machine, cooldown reset correctness,
  * and pending handoff singleton properties.
  *

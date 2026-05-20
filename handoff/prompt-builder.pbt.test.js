@@ -3,7 +3,7 @@ import fc from 'fast-check';
 import { buildHandoffPrompt, MAX_PROMPT_LENGTH, CONTINUATION_INSTRUCTION } from './prompt-builder.js';
 
 /**
- * Property-based tests for the Relay Chrome Extension Prompt Builder.
+ * Property-based tests for the YoinkIt Chrome Extension Prompt Builder.
  * Uses fast-check to verify universal structural properties across all inputs.
  */
 
@@ -69,7 +69,7 @@ describe('Prompt Builder Property-Based Tests', () => {
      * **Validates: Requirements 8.1, 8.4, 8.5, 8.7, 8.8, 8.9, 8.10, 8.11**
      *
      * For any valid Session_Context:
-     * - Always starts with [RELAY HANDOFF]
+     * - Always starts with [YoinkIt handoff]
      * - Always ends with continuation instruction
      * - Goal section always present (with placeholder if empty)
      * - keyOutputs section always present (with placeholder if empty)
@@ -77,11 +77,11 @@ describe('Prompt Builder Property-Based Tests', () => {
      * - codeBlocks section present only when codeBlocks is non-empty
      */
 
-    it('prompt always starts with [RELAY HANDOFF]', () => {
+    it('prompt always starts with [YoinkIt handoff]', () => {
       fc.assert(
         fc.property(contextArb, (context) => {
           const prompt = buildHandoffPrompt(context);
-          expect(prompt.startsWith('[RELAY HANDOFF]')).toBe(true);
+          expect(prompt.startsWith('[YoinkIt handoff]')).toBe(true);
         }),
         { numRuns: 200 }
       );
@@ -193,7 +193,7 @@ describe('Prompt Builder Property-Based Tests', () => {
         fc.property(contextWithCodeArb, (context) => {
           const prompt = buildHandoffPrompt(context);
 
-          const headerIdx = prompt.indexOf('[RELAY HANDOFF]');
+          const headerIdx = prompt.indexOf('[YoinkIt handoff]');
           const sessionIdx = prompt.indexOf('Session Type:');
           const sourceIdx = prompt.indexOf('Source:');
           const goalIdx = prompt.indexOf('## Goal');

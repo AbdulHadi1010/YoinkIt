@@ -1,4 +1,4 @@
-// Relay Chrome Extension - Handoff Prompt Builder
+// YoinkIt Chrome Extension - Handoff Prompt Builder
 // Constructs the structured handoff prompt from Session_Context
 
 const MAX_PROMPT_LENGTH = 4000;
@@ -27,7 +27,7 @@ function buildHandoffPrompt(context) {
   // header, sessionType, source platform, goal, progress summary,
   // last code output, recent exchange, closing instruction
 
-  const header = '[RELAY HANDOFF]';
+  const header = '[YoinkIt handoff]';
   const sessionLine = `Session Type: ${sessionType}`;
   const sourceLine = `Source: ${platform}`;
 

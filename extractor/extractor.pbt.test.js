@@ -4,7 +4,7 @@ import fc from 'fast-check';
 import { extractContext, classifySessionType } from './extractor.js';
 
 /**
- * Property-based tests for the Relay Chrome Extension Extractor module.
+ * Property-based tests for the YoinkIt Chrome Extension Extractor module.
  * Uses fast-check to verify universal properties across all inputs.
  */
 

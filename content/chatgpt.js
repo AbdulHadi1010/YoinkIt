@@ -1,4 +1,4 @@
-// Relay Chrome Extension - ChatGPT Content Script
+// YoinkIt Chrome Extension - ChatGPT Content Script
 // Runs at document_start to intercept fetch before page scripts
 
 /**
@@ -86,7 +86,7 @@ function safeSendMessage(message, callback) {
           startObserver();
         }
       } catch (e) {
-        console.error('[Relay] Failed to parse selectors:', e);
+        console.error('[YoinkIt] Failed to parse selectors:', e);
         selectors = null;
       }
     }

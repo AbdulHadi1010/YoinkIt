@@ -1,4 +1,4 @@
-# Relay Privacy Policy
+# YoinkIt Privacy Policy
 
 **Last Updated:** June 2025
 
@@ -70,4 +70,4 @@ If you have questions or concerns about this privacy policy, please contact us:
 
 ---
 
-*This privacy policy applies to the Relay Chrome Extension available on the Chrome Web Store.*
+*This privacy policy applies to the YoinkIt Chrome Extension available on the Chrome Web Store.*

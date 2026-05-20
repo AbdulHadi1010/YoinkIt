@@ -1,4 +1,4 @@
-// Relay Chrome Extension - Handoff Injector
+// YoinkIt Chrome Extension - Handoff Injector
 // Executed in the target platform tab via chrome.scripting.executeScript()
 // Reads relay_pending_handoff from storage, builds the prompt, and injects it
 
@@ -17,7 +17,7 @@
 
     // Validate data — abort with notification if missing/invalid (Req 15 AC5, AC6)
     if (!context || !context.platform) {
-      await notifyUser('Relay handoff failed: no pending context found.');
+      await notifyUser('YoinkIt handoff failed: no pending context found.');
       return;
     }
 
@@ -26,7 +26,7 @@
       const extractedTime = new Date(context.extractedAt).getTime();
       if (Date.now() - extractedTime > HANDOFF_EXPIRY) {
         await chrome.storage.local.remove('relay_pending_handoff');
-        await notifyUser('Relay handoff expired. Please try again.');
+        await notifyUser('YoinkIt handoff expired. Please try again.');
         return;
       }
     }
@@ -109,10 +109,10 @@
         const prompt = buildHandoffPrompt(data.relay_pending_handoff);
         await clipboardFallback(prompt);
       } else {
-        await notifyUser('Relay: Automatic injection failed. Please re-initiate the handoff.');
+        await notifyUser('YoinkIt: Automatic injection failed. Please re-initiate the handoff.');
       }
     } catch (_) {
-      await notifyUser('Relay: Automatic injection failed. Please re-initiate the handoff.');
+      await notifyUser('YoinkIt: Automatic injection failed. Please re-initiate the handoff.');
     }
   }
 
@@ -127,7 +127,7 @@
     const MAX_LENGTH = 4000;
     const INSTRUCTION = '---\nPlease acknowledge this context and continue directly from where we left off. Do not ask me to re-explain what I need.';
 
-    const header = '[RELAY HANDOFF]';
+    const header = '[YoinkIt handoff]';
     const sessionLine = `Session Type: ${ctx.sessionType || 'general'}`;
     const sourceLine = `Source: ${ctx.platform || 'unknown'}`;
 
@@ -326,10 +326,10 @@
   async function clipboardFallback(prompt) {
     try {
       await navigator.clipboard.writeText(prompt);
-      await notifyUser('Relay: Prompt copied to clipboard. Paste it into the chat.');
+      await notifyUser('YoinkIt: Prompt copied to clipboard. Paste it into the chat.');
     } catch (e) {
       // Both injection and clipboard failed (Req 7 AC7)
-      await notifyUser('Relay: Automatic injection failed. Please re-initiate the handoff.');
+      await notifyUser('YoinkIt: Automatic injection failed. Please re-initiate the handoff.');
     }
   }
 
@@ -343,7 +343,7 @@
         chrome.notifications.create({
           type: 'basic',
           iconUrl: chrome.runtime.getURL('icons/icon48.png'),
-          title: 'Relay',
+          title: 'YoinkIt',
           message: message
         });
       }

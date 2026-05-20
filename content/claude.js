@@ -1,4 +1,4 @@
-// Relay Chrome Extension - Claude Content Script
+// YoinkIt Chrome Extension - Claude Content Script
 // Runs at document_idle on claude.ai
 
 /**
@@ -120,7 +120,7 @@ function safeSendMessage(message, callback) {
           startObserver();
         }
       } catch (e) {
-        console.error('[Relay] Failed to parse selectors:', e);
+        console.error('[YoinkIt] Failed to parse selectors:', e);
         selectors = null;
       }
     }

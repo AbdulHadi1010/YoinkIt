@@ -1,5 +1,5 @@
 /**
- * Generate PNG icons for the Relay Chrome Extension.
+ * Generate PNG icons for the YoinkIt Chrome Extension.
  * 
  * Creates solid purple (#7c3aed) icons with a simple baton/relay design
  * using raw PNG generation (no external dependencies needed).

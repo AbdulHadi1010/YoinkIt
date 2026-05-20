@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import fc from 'fast-check';
 
 /**
- * Property-based tests for the Relay Chrome Extension Popup Smart Suggestion logic.
+ * Property-based tests for the YoinkIt Chrome Extension Popup Smart Suggestion logic.
  * Uses fast-check to verify Property 13: Smart Suggestion Optimality.
  *
  * Since popup.js uses chrome APIs and is not a module, we re-implement the core

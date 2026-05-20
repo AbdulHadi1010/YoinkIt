@@ -1,7 +1,7 @@
 /**
- * Relay Chrome Extension - Service Worker
+ * YoinkIt Chrome Extension - Service Worker
  *
- * Central orchestrator for the Relay extension. Handles:
+ * Central orchestrator for the YoinkIt extension. Handles:
  * - Usage tracking initialization (relay_usage)
  * - Remote selector fetching and caching
  * - Message routing from content scripts

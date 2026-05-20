@@ -1,7 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Relay",
-  "description": "Never hit an AI dead end again. Seamlessly hand off conversations between AI platforms.",
+  "name": "YoinkIt",
+  "short_name": "YoinkIt",
+  "description": "Yoink your AI chat to the next platform instantly when your free limit runs out.",
   "version": "1.0.0",
   "permissions": [
     "storage",

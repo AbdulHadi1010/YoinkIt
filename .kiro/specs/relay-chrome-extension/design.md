@@ -299,7 +299,7 @@ Please acknowledge this context and continue directly from where we left off. Do
 **UI Layout:**
 ```
 ┌─────────────────────────────┐
-│  ⚡ Relay Fleet Status      │
+│  Relay Fleet Status      │
 ├─────────────────────────────┤
 │  🟢 ChatGPT    12/40 msgs  │
 │  🔴 Claude     00:45:23    │
